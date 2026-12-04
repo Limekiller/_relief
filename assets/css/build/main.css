@@ -301,13 +301,13 @@ img {
 }
 
 .featured-container {
-  height: calc(80vh - 8rem);
+  min-height: calc(80vh - 8rem);
   display: flex;
   gap: 2rem;
   margin-top: -2rem;
 }
 .featured-container.half {
-  height: calc(40vh - 8rem);
+  min-height: calc(40vh - 8rem);
 }
 .featured-container.half h1 {
   margin-bottom: 0.75rem;
@@ -316,6 +316,7 @@ img {
   object-fit: cover;
   margin: 0 !important;
   width: 50%;
+  max-height: calc(80vh - 8rem);
   max-width: unset !important;
 }
 .featured-container .header {
